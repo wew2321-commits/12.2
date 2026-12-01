@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "python_implementation": "CPython",
+  "networkx": "3.5",
+  "matplotlib": "3.10.3",
+  "psutil": "7.0.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "logical_cpu_count": 24,
+  "physical_memory_bytes": 16869285888,
+  "code_revision": "not-recorded",
+  "input_sha256": {
+    "SPARTA_DATA.txt": "1e16574d48a63a96a8af0421e0c2e744320475f9775d38c943fe6c9b70d95842",
+    "starlink_leo_case.txt": "743e5a179983785784f93a590433cbab12cbfa3cab06ab52089b7e85095a2a11"
+  }
+}

@@ -1,0 +1,13 @@
+﻿variant,requested_K,returned_semantic_chains,distinct_semantic_chains,exact_duplicates,oracle_topK_recovered,semantic_retention_ratio,missing_from_oracle_topK,extra_vs_oracle_topK,priority_valid_topK,strict_better_required,strict_better_recovered,cutoff_tie_group_size,cutoff_cost,cutoff_steps,shortest_path_calls,candidates_inserted,max_candidate_queue
+Full SSC-Yen,3,3,3,0,3,1.0,0,0,True,2,2,1,0.333333333333,3,9,5,4
+w/o technique-aware prefix,3,3,3,0,3,1.0,0,0,True,2,2,1,0.333333333333,3,9,5,4
+w/o exact parallel-edge removal,3,3,3,0,1,0.3333333333333333,2,2,False,2,1,1,0.333333333333,3,10,5,4
+w/o semantic signature,3,3,3,0,1,0.3333333333333333,2,2,False,2,1,1,0.333333333333,3,9,3,2
+Full SSC-Yen,10,10,10,0,10,1.0,0,0,True,4,4,6,0.375,4,42,17,9
+w/o technique-aware prefix,10,10,10,0,9,0.9,1,1,False,4,4,6,0.375,4,42,17,9
+w/o exact parallel-edge removal,10,10,10,0,3,0.3,7,7,False,4,1,6,0.375,4,44,17,9
+w/o semantic signature,10,10,10,0,1,0.1,9,9,False,4,1,6,0.375,4,40,12,4
+Full SSC-Yen,15,15,15,0,15,1.0,0,0,True,10,10,5,0.5,4,67,23,10
+w/o technique-aware prefix,15,15,15,0,13,0.8666666666666667,2,2,False,10,9,5,0.5,4,67,22,9
+w/o exact parallel-edge removal,15,15,15,0,3,0.2,12,12,False,10,3,5,0.5,4,68,27,14
+w/o semantic signature,15,15,15,0,1,0.06666666666666667,14,14,False,10,1,5,0.5,4,64,16,4

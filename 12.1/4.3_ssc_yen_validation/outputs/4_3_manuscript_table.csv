@@ -1,0 +1,5 @@
+﻿Method,Semantic retention (%),Recovered Oracle Top-15,Tie-aware priority valid,Search graph nodes |V|,Search graph edges |E|,Prep+search median (ms),Prep+search IQR (ms),Graph expansion
+Simple-graph Yen,20.0,3/15,False,337,520,6.5749,1.1611,No
+Edge-expanded Yen,100.0,15/15,True,1333,1992,18.7356,0.7148,Yes
+Direct multigraph-aware Yen,100.0,15/15,True,337,996,9.7948,1.4934,No
+SSC-Yen,100.0,15/15,True,337,996,9.2084,0.6607,No

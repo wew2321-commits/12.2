@@ -1,0 +1,6 @@
+﻿cost_configuration,criticality,edge_transform,graph_nodes,graph_edges,feasible_semantic_chains,same_query_graph_edge_set_as_baseline,same_feasible_semantic_set_as_baseline,exact_topK_size,boundary_inclusive_topK_size,jaccard_vs_medium_baseline,added_paths_vs_baseline,removed_paths_vs_baseline,mean_absolute_midrank_shift_shared_paths,SSC_Yen_exact_Oracle_TopK_recovered,SSC_Yen_strictly_better_paths_recovered,SSC_Yen_tie_aware_priority_valid,SSC_Yen_returned_paths,shortest_path_calls
+Medium NRS (baseline),medium,identity,336,1096,14074,True,True,15,16,1.0,0,0,0.0,15/15,10/10,True,15,67
+Low NRS,low,identity,336,1096,14074,True,True,15,18,0.888889,2,0,1.125,15/15,12/12,True,15,64
+High NRS,high,identity,336,1096,14074,True,True,15,16,1.0,0,0,0.0,15/15,10/10,True,15,67
+Squared medium costs,medium,square,336,1096,14074,True,True,15,16,1.0,0,0,0.0,15/15,10/10,True,15,67
+Square-root medium costs,medium,sqrt,336,1096,14074,True,True,15,15,0.47619,5,6,1.2,15/15,13/13,True,15,63

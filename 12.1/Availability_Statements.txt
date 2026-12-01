@@ -1,0 +1,7 @@
+DATA AVAILABILITY
+
+The SPARTA attack-knowledge data and Starlink two-line element (TLE) data used in this study were obtained from the sources cited in the manuscript. The scenario-adapted state-transition rules are provided in Supplementary Table S1. The processed data supporting the reported path-validation, method-comparison, ablation, cost-sensitivity, and full-pipeline results, including individual full-pipeline run records, are available in the reproducibility archive identified in the Code availability statement.
+
+CODE AVAILABILITY
+
+The code used for scenario-specific attack-state graph construction, SSC-Yen search, the comparison methods, exhaustive Oracle generation, ablation experiments, cost-sensitivity analysis, and performance evaluation is publicly available at [ADD THE PUBLIC REPOSITORY URL/DOI AND VERSION AFTER DEPOSIT]. The archive includes the experiment configurations, software dependency files, reproduction instructions, and the processed result files used to produce the reported tables and figures, including the complete Top-10 path records and 600 individual full-pipeline run records.

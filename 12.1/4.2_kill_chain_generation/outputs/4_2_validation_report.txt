@@ -1,0 +1,9 @@
+Experiment 4.2 revised validation
+V=336, E=1096, transitions=1096
+Requested K=10, returned K=10
+Exact duplicate semantic signatures=0
+Same-node/different-technique variant rows=10
+Search stats={'shortest_path_calls': 42, 'candidates_inserted': 17, 'max_candidate_queue': 9}
+Smax sensitivity rows=[{'Smax': 8, 'graph_nodes': 336, 'graph_edges': 1096, 'feasible_semantic_chains': 14074, 'SSC_Yen_recovered_own_Oracle_TopK': '10/10', 'Oracle_TopK_recovered_vs_Smax12': '10/10', 'pruned_state_candidates': 0, 'max_candidate_state_cardinality': 8}, {'Smax': 12, 'graph_nodes': 336, 'graph_edges': 1096, 'feasible_semantic_chains': 14074, 'SSC_Yen_recovered_own_Oracle_TopK': '10/10', 'Oracle_TopK_recovered_vs_Smax12': '10/10', 'pruned_state_candidates': 0, 'max_candidate_state_cardinality': 8}, {'Smax': 16, 'graph_nodes': 336, 'graph_edges': 1096, 'feasible_semantic_chains': 14074, 'SSC_Yen_recovered_own_Oracle_TopK': '10/10', 'Oracle_TopK_recovered_vs_Smax12': '10/10', 'pruned_state_candidates': 0, 'max_candidate_state_cardinality': 8}]
+R08-R11 acceptance conditions are conditional modeling qualifications in Supplementary Table S1; operational command acceptance is not measured or enforced as a separate state by this experiment.
+Interpretation: same state-node sequence with a different SPARTA technique sequence is retained as a distinct semantic kill chain.

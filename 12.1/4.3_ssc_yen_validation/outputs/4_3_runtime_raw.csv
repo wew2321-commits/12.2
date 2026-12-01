@@ -1,0 +1,21 @@
+﻿method,repeat,prep_search_runtime_ms
+Simple-graph Yen,1,6.424725
+Simple-graph Yen,2,6.57492
+Simple-graph Yen,3,6.352816
+Simple-graph Yen,4,7.585861
+Simple-graph Yen,5,8.031751
+Edge-expanded Yen,1,18.349481
+Edge-expanded Yen,2,21.02796
+Edge-expanded Yen,3,18.176581
+Edge-expanded Yen,4,19.064316
+Edge-expanded Yen,5,18.735612
+Direct multigraph-aware Yen,1,111.243932
+Direct multigraph-aware Yen,2,10.199782
+Direct multigraph-aware Yen,3,8.706416
+Direct multigraph-aware Yen,4,9.794844
+Direct multigraph-aware Yen,5,8.18424
+SSC-Yen,1,9.768103
+SSC-Yen,2,8.288067
+SSC-Yen,3,8.58951
+SSC-Yen,4,9.208441
+SSC-Yen,5,9.250214

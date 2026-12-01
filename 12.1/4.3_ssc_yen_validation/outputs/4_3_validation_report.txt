@@ -1,0 +1,11 @@
+Experiment 4.3 enhanced validation
+Oracle semantic chains=14074; evaluated top K=15
+SSC-Yen Top-K semantic set equals Oracle Top-K set=True
+SSC-Yen exact duplicate count=0
+Direct multigraph-aware Yen exact duplicate count=0
+Top-K boundary audit={'priority_valid_topK': True, 'strict_better_required': 10, 'strict_better_recovered': 10, 'cutoff_tie_group_size': 6, 'cutoff_cost': 0.5, 'cutoff_steps': 4, 'valid_semantic_chains': 14074, 'exact_topK_size': 15, 'boundary_inclusive_size': 16, 'boundary_tie_group_size': 6}
+Direct baseline search stats={'shortest_path_calls': 67, 'candidates_inserted': 23, 'max_candidate_queue': 10}
+Ablations separately remove technique-aware prefix matching, exact parallel-edge removal, and semantic-signature deduplication.
+Search stats (full SSC-Yen)={'shortest_path_calls': 67, 'candidates_inserted': 23, 'max_candidate_queue': 10}
+Prefix toy case: full=4, node-only=3, common=3, missing=1, extra=0
+Boundary cases passed=3/3

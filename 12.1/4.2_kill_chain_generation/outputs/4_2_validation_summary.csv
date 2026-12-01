@@ -1,0 +1,7 @@
+﻿check,passed,total
+scene_edges_valid,10,10
+acyclic,10,10
+target_terminated,10,10
+no_post_target_extension,10,10
+semantic_unique,10,10
+cost_consistent,10,10

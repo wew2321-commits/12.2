@@ -1,0 +1,4 @@
+﻿Smax,graph_nodes,graph_edges,feasible_semantic_chains,SSC_Yen_recovered_own_Oracle_TopK,Oracle_TopK_recovered_vs_Smax12,pruned_state_candidates,max_candidate_state_cardinality
+8,336,1096,14074,10/10,10/10,0,8
+12,336,1096,14074,10/10,10/10,0,8
+16,336,1096,14074,10/10,10/10,0,8

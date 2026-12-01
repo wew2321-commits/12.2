@@ -1,0 +1,10 @@
+Experiment 4.4 submission-hardened performance evaluation
+K values=[1, 3, 5, 8, 10, 12, 15]; K repeats=30; warmups=2
+Scale values=[2, 4, 8, 16, 32]; scale repeats=5
+Scale raw timing records=75 (expected 75).
+Scale target: CONTROL_PROCESS_ABNORMAL on any instantiated LEO (query-coupled scaling).
+Legacy fixed-target active-node range=121..121
+Revised query-coupled active-node range=225..3345
+Search-only runtime is recorded; use --measure-e2e for optional preparation+search timing.
+Figure 7 displays medians with 25th-75th percentile IQR error bars; these search-only timings exclude data loading, attack-state graph construction, and query-graph preprocessing.
+Use measure_full_pipeline.py for the reviewer-requested end-to-end stage times and peak RSS measurements.

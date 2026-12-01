@@ -1,0 +1,2 @@
+﻿SPARTA_version,criticality,N_LEO,TLE_satellites,rules_defined,rules_skipped,Smax,Smax_pruned_state_candidates,transition_instances,V,E,parallel_node_pairs,requested_K,returned_K
+v4.0.1,medium,2,STARLINK-1008|STARLINK-1012,24,0,12,0,1096,336,1096,336,10,10

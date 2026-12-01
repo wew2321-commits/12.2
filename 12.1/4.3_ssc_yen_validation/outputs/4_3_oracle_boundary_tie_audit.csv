@@ -1,0 +1,2 @@
+﻿priority_valid_topK,strict_better_required,strict_better_recovered,cutoff_tie_group_size,cutoff_cost,cutoff_steps,valid_semantic_chains,exact_topK_size,boundary_inclusive_size,boundary_tie_group_size
+True,10,10,6,0.5,4,14074,15,16,6

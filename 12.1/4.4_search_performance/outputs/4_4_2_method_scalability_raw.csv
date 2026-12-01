@@ -1,0 +1,76 @@
+﻿method,N_LEO,repeat,runtime_search_ms
+SSC-Yen,2,1,2.2591
+SSC-Yen,2,2,2.0752
+SSC-Yen,2,3,2.2081
+SSC-Yen,2,4,2.2098
+SSC-Yen,2,5,2.127
+Simple-graph Yen,2,1,1.9465
+Simple-graph Yen,2,2,1.6802
+Simple-graph Yen,2,3,1.6732
+Simple-graph Yen,2,4,1.6004
+Simple-graph Yen,2,5,1.6227
+Edge-expanded Yen,2,1,3.3242
+Edge-expanded Yen,2,2,3.368
+Edge-expanded Yen,2,3,3.3246
+Edge-expanded Yen,2,4,3.2356
+Edge-expanded Yen,2,5,3.2948
+SSC-Yen,4,1,3.1981
+SSC-Yen,4,2,2.8494
+SSC-Yen,4,3,2.6321
+SSC-Yen,4,4,2.9346
+SSC-Yen,4,5,2.8636
+Simple-graph Yen,4,1,2.3175
+Simple-graph Yen,4,2,2.3493
+Simple-graph Yen,4,3,2.3423
+Simple-graph Yen,4,4,2.3634
+Simple-graph Yen,4,5,2.3753
+Edge-expanded Yen,4,1,5.1351
+Edge-expanded Yen,4,2,5.0707
+Edge-expanded Yen,4,3,5.8212
+Edge-expanded Yen,4,4,5.3876
+Edge-expanded Yen,4,5,5.1265
+SSC-Yen,8,1,4.3016
+SSC-Yen,8,2,4.0551
+SSC-Yen,8,3,4.071
+SSC-Yen,8,4,4.1946
+SSC-Yen,8,5,4.378
+Simple-graph Yen,8,1,3.4037
+Simple-graph Yen,8,2,3.2854
+Simple-graph Yen,8,3,3.2809
+Simple-graph Yen,8,4,3.2986
+Simple-graph Yen,8,5,3.2432
+Edge-expanded Yen,8,1,9.856
+Edge-expanded Yen,8,2,9.36
+Edge-expanded Yen,8,3,9.4993
+Edge-expanded Yen,8,4,9.3301
+Edge-expanded Yen,8,5,11.1049
+SSC-Yen,16,1,10.0808
+SSC-Yen,16,2,9.7262
+SSC-Yen,16,3,7.8186
+SSC-Yen,16,4,7.6317
+SSC-Yen,16,5,7.6533
+Simple-graph Yen,16,1,5.4206
+Simple-graph Yen,16,2,6.1837
+Simple-graph Yen,16,3,5.9833
+Simple-graph Yen,16,4,5.6832
+Simple-graph Yen,16,5,7.2182
+Edge-expanded Yen,16,1,19.4199
+Edge-expanded Yen,16,2,19.7337
+Edge-expanded Yen,16,3,18.8949
+Edge-expanded Yen,16,4,19.4146
+Edge-expanded Yen,16,5,19.3434
+SSC-Yen,32,1,17.6185
+SSC-Yen,32,2,17.1927
+SSC-Yen,32,3,18.2912
+SSC-Yen,32,4,17.4537
+SSC-Yen,32,5,17.9898
+Simple-graph Yen,32,1,10.7738
+Simple-graph Yen,32,2,11.3449
+Simple-graph Yen,32,3,11.1465
+Simple-graph Yen,32,4,10.8595
+Simple-graph Yen,32,5,10.7168
+Edge-expanded Yen,32,1,43.2158
+Edge-expanded Yen,32,2,73.4588
+Edge-expanded Yen,32,3,42.5728
+Edge-expanded Yen,32,4,41.7578
+Edge-expanded Yen,32,5,43.9228

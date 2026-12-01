@@ -1,0 +1,4 @@
+﻿case,requested_K,available_paths,returned_paths,expected_behavior,passed
+Unreachable target,10,0,0,Return empty set,True
+K exceeds available paths,10,2,2,Return all available unique paths,True
+Source already satisfies target,10,0,0,Return empty set; zero-step chain excluded,True

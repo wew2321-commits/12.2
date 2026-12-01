@@ -1,0 +1,26 @@
+{
+  "purpose": "formal_manuscript_experiment",
+  "k_values": [
+    1,
+    3,
+    5,
+    8,
+    10,
+    12,
+    15
+  ],
+  "k_repetitions_per_value": 30,
+  "scale_values_repeated": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "scale_repetitions_per_value": 5,
+  "warmup_runs_per_timing_group": 2,
+  "endpoint_validation_N_LEO": 512,
+  "endpoint_validation_type": "single executability validation; not included in repeated runtime statistics",
+  "timing_scope": "path-search stage only; excludes data loading, attack-state graph construction, and baseline graph transformation preprocessing",
+  "note": "The experiment script runs the full manuscript protocol only; reduced/quick-run modes and repetition-count overrides are not included."
+}

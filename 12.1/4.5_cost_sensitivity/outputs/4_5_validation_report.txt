@@ -1,0 +1,1 @@
+Configs=5; graph=336 nodes/1096 edges; feasible semantic paths=14074; all topology and feasible-path invariants held=True.
